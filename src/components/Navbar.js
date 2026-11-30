@@ -84,7 +84,7 @@ export default function Navbar() {
   const showSolidBg = scrolled || isLightTopPage;
 
   // Which logo to show
-  const logoSrc = showSolidBg ? "/akblue.jpeg" : "/akwhite.png";
+  const logoSrc = showSolidBg ? "/akt.png" : "/akwhite.png";
 
   // Gradient style for text
   const gradientStyle = {

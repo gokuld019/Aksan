@@ -142,69 +142,80 @@ export default function ContactUs() {
   return (
     <main className="w-full bg-white" style={{ fontFamily: "'Noto Sans', sans-serif" }}>
       {/* Hero Section */}
-      <section className="relative overflow-hidden">
-        <img
-          src="/contactbanner.webp"
-          alt=""
-          className="absolute inset-0 h-full w-full object-cover"
-        />
+<section className="relative overflow-hidden">
+  <img
+    src="/contactbanner.webp"
+    alt=""
+    className="absolute inset-0 h-full w-full object-cover"
+  />
 
-        <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 py-24 md:py-32">
-          <motion.p
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-            className="mb-4 flex items-center gap-2 text-sm font-semibold tracking-widest"
-            style={{ color: ORANGE, fontFamily: "'Noto Sans', sans-serif" }}
-          >
-            CONTACT US
-            <span className="inline-block h-px w-10" style={{ backgroundColor: ORANGE }} />
-          </motion.p>
+  {/* soft gradient so text stays crisp over the photo */}
+  <div
+    aria-hidden="true"
+    className="absolute inset-0"
+    style={{
+      background:
+        "linear-gradient(90deg, rgba(10,31,69,0.85) 0%, rgba(10,31,69,0.45) 45%, rgba(10,31,69,0) 75%)",
+    }}
+  />
 
-          <motion.h1
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.05 }}
-            className="max-w-xl text-4xl font-bold leading-tight text-white md:text-5xl"
-            style={{ fontFamily: "'Noto Sans', sans-serif" }}
-          >
-            Your Vision.{" "}
-            <span style={{ color: ORANGE }}>Our Expertise.</span>
-          </motion.h1>
+  {/* pt-* is the gap below the logo/navbar: increase it for more space */}
+  <div className="relative z-10 mx-auto max-w-[1400px] px-4 pb-24 pt-32 sm:px-6 md:pb-32 md:pt-40 lg:px-8 lg:pt-44">
+    <motion.p
+      initial={{ opacity: 0, y: 10 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.5 }}
+      className="mb-6 flex items-center gap-3 text-xs font-semibold tracking-[0.25em]"
+      style={{ color: ORANGE, fontFamily: "'Noto Sans', sans-serif" }}
+    >
+      <span className="inline-block h-px w-10" style={{ backgroundColor: ORANGE }} />
+      CONTACT US
+    </motion.p>
 
-          <motion.p
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="mt-5 max-w-md text-sm leading-relaxed text-slate-300 md:text-base"
-            style={{ fontFamily: "'Noto Sans', sans-serif" }}
-          >
-            Have a question or looking for expert financial advisory? We're
-            here to help you navigate your capital market journey with confidence.
-          </motion.p>
+    <motion.h1
+      initial={{ opacity: 0, y: 16 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6, delay: 0.05 }}
+      className="max-w-xl text-4xl font-bold leading-[1.1] tracking-tight text-white md:text-6xl"
+      style={{ fontFamily: "'Noto Sans', sans-serif" }}
+    >
+      Your Vision.{" "}
+      <span style={{ color: ORANGE }}>Our Expertise.</span>
+    </motion.h1>
 
-          <motion.a
-            href="#contact-form"
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-            className="mt-8 inline-flex items-center gap-3 rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#0F2A5C] transition-transform hover:-translate-y-0.5"
-            style={{ fontFamily: "'Noto Sans', sans-serif" }}
-          >
-            Talk To Our Experts
-            <span
-              className="flex h-6 w-6 items-center justify-center rounded-full text-white"
-              style={{ backgroundColor: ORANGE }}
-            >
-              <ArrowRight size={14} />
-            </span>
-          </motion.a>
-        </div>
-      </section>
+    <motion.p
+      initial={{ opacity: 0, y: 16 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6, delay: 0.1 }}
+      className="mt-6 max-w-md text-sm leading-relaxed text-slate-200 md:text-base"
+      style={{ fontFamily: "'Noto Sans', sans-serif" }}
+    >
+      Have a question or looking for expert financial advisory? We're
+      here to help you navigate your capital market journey with confidence.
+    </motion.p>
+
+    <motion.a
+      href="#contact-form"
+      initial={{ opacity: 0, y: 16 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6, delay: 0.15 }}
+      className="mt-10 inline-flex items-center gap-3 rounded-full bg-white px-6 py-3 text-sm font-semibold text-[#0F2A5C] transition-transform hover:-translate-y-0.5"
+      style={{ fontFamily: "'Noto Sans', sans-serif" }}
+    >
+      Talk To Our Experts
+      <span
+        className="flex h-6 w-6 items-center justify-center rounded-full text-white"
+        style={{ backgroundColor: ORANGE }}
+      >
+        <ArrowRight size={14} />
+      </span>
+    </motion.a>
+  </div>
+</section>
 
       {/* Contact Form Section */}
       <section id="contact-form" className="relative z-10 mx-auto -mt-10 max-w-[1400px] px-4 sm:px-6 lg:px-8 pb-20 md:-mt-16">

@@ -400,8 +400,8 @@ export default function WhyAksan() {
             background: "linear-gradient(135deg, #0B2A4D 0%, #0F3A66 60%, #12457A 100%)",
           }}
         >
-          {/* Left: Phone mockup — hidden on mobile, visible from md up */}
-          <div className="relative order-2 lg:order-1 hidden md:block md:h-[280px] lg:h-full">
+          {/* Left: Phone mockup — hidden on mobile & tablet, visible from lg up */}
+          <div className="relative order-2 lg:order-1 hidden lg:block lg:h-full">
             {/* On large screens the image is anchored to the card's bottom border */}
             <div className="absolute -top-18 md:-top-6 lg:top-auto lg:-bottom-20 left-1/2 -translate-x-1/2 lg:-left-16 lg:translate-x-0 w-[240px] sm:w-[300px] md:w-[360px] lg:w-[480px]">
               <Image
