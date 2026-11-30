@@ -22,7 +22,7 @@ export const awards = [
     date: "Listing Ceremony: 26 May 2023",
     image: "/gallery/aksangallery2.webp",
     gallery: [
-        // "/gallery/aksangallery2.webp",
+        "/Awards/Krishka-awards8.webp",
         "/Awards/Krishka-awards1.webp",
         "/Awards/Krishka-awards2.webp",
         "/Awards/Krishka-awards3.webp",
