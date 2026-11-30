@@ -155,9 +155,10 @@ export default function Services() {
   return (
     <div className={`${notoSans.className} overflow-hidden`}>
       {/* HERO BANNER */}
+      {/* min-h is raised so the extra top padding (gap below the logo) doesn't squeeze the hero */}
       <section
         ref={heroRef}
-        className="relative w-full min-h-[380px] sm:min-h-[450px] md:min-h-[520px] flex items-end overflow-hidden"
+        className="relative w-full min-h-[460px] sm:min-h-[520px] md:min-h-[600px] flex items-end overflow-hidden"
       >
         <motion.div
           style={{ y: heroImageY, scale: heroImageScale }}
@@ -173,7 +174,8 @@ export default function Services() {
         </motion.div>
         <div className="absolute inset-0 bg-gradient-to-r from-[#0b1a3a] via-[#0b1a3a]/85 to-[#0b1a3a]/20 -z-10" />
 
-        <div className="relative z-10 w-full max-w-[1400px] mx-auto px-5 sm:px-6 lg:px-8 pb-10 sm:pb-14 md:pb-16">
+        {/* pt-* = gap below the logo / navbar. Change lg:pt-44 to adjust on desktop */}
+        <div className="relative z-10 w-full max-w-[1400px] mx-auto px-5 sm:px-6 lg:px-8 pt-32 sm:pt-36 md:pt-40 lg:pt-44 pb-10 sm:pb-14 md:pb-16">
           <div className="max-w-2xl">
             <motion.div
               initial={{ opacity: 0, x: -20 }}

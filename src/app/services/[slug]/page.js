@@ -31,7 +31,8 @@ export default async function ServiceDetailPage({ params }) {
     <main className="bg-white min-h-screen" style={{ fontFamily: "'Noto Sans', sans-serif" }}>
 
       {/* HERO BANNER */}
-      <section className="relative w-full min-h-[300px] sm:min-h-[380px] lg:min-h-[480px] flex items-center overflow-hidden">
+      {/* min-h is raised so the extra top padding (gap below the logo) doesn't squeeze the hero */}
+      <section className="relative w-full min-h-[380px] sm:min-h-[460px] lg:min-h-[560px] flex items-center overflow-hidden">
         <Image
           src={banner.image || "/HomeBanner.png"}
           alt={`AKSAN ${service.title} — ${banner.subtitle || "Service banner"}`}
@@ -41,8 +42,8 @@ export default async function ServiceDetailPage({ params }) {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#0b1a3a] via-[#0b1a3a]/85 to-[#0b1a3a]/20" />
 
-        {/* Top padding clears the fixed navbar so the text sits centered in the visible banner area */}
-        <div className="relative z-10 w-full max-w-[1400px] mx-auto px-5 sm:px-6 lg:px-8 pt-24 sm:pt-28 lg:pt-36 pb-10 sm:pb-14 lg:pb-16">
+        {/* pt-* = gap below the logo / navbar. Change lg:pt-44 to adjust on desktop */}
+        <div className="relative z-10 w-full max-w-[1400px] mx-auto px-5 sm:px-6 lg:px-8 pt-32 sm:pt-36 lg:pt-44 pb-10 sm:pb-14 lg:pb-16">
           <div className="max-w-2xl">
             <span className="text-orange-500 font-semibold text-[11px] sm:text-sm tracking-[0.15em] uppercase block mb-2.5 sm:mb-3">
               {banner.tag || "Our Services"}
