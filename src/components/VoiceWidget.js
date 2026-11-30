@@ -39,15 +39,18 @@ import {
 
 /* ============================================================
   SITE FONT OPTIONS
+  NOTE: all of these are variable fonts, so no `weight` array is
+  passed. This avoids the Turbopack "queries have exactly one
+  entry" build error on Next 16 / Vercel and every weight still works.
   ============================================================ */
-const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-inter" });
-const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-jakarta" });
-const manrope = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-manrope" });
-const sora = Sora({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-sora" });
-const outfit = Outfit({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-outfit" });
-const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-space-grotesk" });
-const dmSans = DM_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-dm-sans" });
-const lexend = Lexend({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-lexend" });
+const inter = Inter({ subsets: ["latin"], display: "swap", variable: "--font-inter" });
+const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], display: "swap", variable: "--font-jakarta" });
+const manrope = Manrope({ subsets: ["latin"], display: "swap", variable: "--font-manrope" });
+const sora = Sora({ subsets: ["latin"], display: "swap", variable: "--font-sora" });
+const outfit = Outfit({ subsets: ["latin"], display: "swap", variable: "--font-outfit" });
+const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], display: "swap", variable: "--font-space-grotesk" });
+const dmSans = DM_Sans({ subsets: ["latin"], display: "swap", variable: "--font-dm-sans" });
+const lexend = Lexend({ subsets: ["latin"], display: "swap", variable: "--font-lexend" });
 
 const FONT_OPTIONS = [
   { id: "default", label: "Default (Noto Sans)", className: "", cssVar: null, preview: "Aa" },
